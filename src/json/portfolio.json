@@ -1,0 +1,152 @@
+{
+    "portfolio": [
+      {
+        "id": 1,
+        "name": "Classroom",
+        "details": "Modélisation 3D d'une salle de classe sur Blender.Ce projet a commencé en août 2024 avec une première version présentée en juillet. Il a ensuite été amélioré en octobre 2024 pour une présentation lors d'un entretien professionnel en 3ème année.",
+        "begin": "2024-08-10",
+        "end": "2024-10-02",
+        "tags": ["Blender"],
+        "src": "/src/assets/images/portfolio/classroom.png"
+      },
+      {
+        "id": 2,
+        "name": "Sky",
+        "details": "Expérimentation du flou sur Aseprite.Projet rapide visant à explorer les effets de flou dans le pixel art afin d'améliorer la profondeur et l'ambiance des ciels numériques.",
+        "begin": "2025-01-17",
+        "end": "2025-01-17",
+        "tags": ["Aseprite"],
+        "src": "/src/assets/images/portfolio/sky.png"
+      },
+      {
+        "id": 3,
+        "name": "Bathroom",
+        "details": "Scène 3D inspirée du clip 'Kororon' d'Eve.Ce projet avait pour objectif d'expérimenter un shader stylisé pour créer une ambiance unique et immersive. L'accent a été mis sur le travail des ombres et des reflets.",
+        "begin": "2025-01-17",
+        "end": "2025-01-17",
+        "tags": ["Blender"],
+        "src": "/src/assets/images/portfolio/bathroom.png"
+      },
+      {
+        "id": 4,
+        "name": "Cones",
+        "details": "Modélisation 3D de cônes avec une texture peinte à la main.Entraînement à la création et l'application de textures personnalisées pour donner plus de caractère aux modèles 3D.",
+        "begin": "2025-01-17",
+        "end": "2025-01-17",
+        "tags": ["Blender"],
+        "src": "/src/assets/images/portfolio/cones.png"
+      },
+      {
+        "id": 5,
+        "name": "Distributor",
+        "details": "Modélisation 3D d'un distributeur automatique.Ce projet visait à perfectionner la modélisation d'objets du quotidien tout en se concentrant sur l'éclairage et les matériaux pour un rendu plus réaliste.",
+        "begin": "2025-01-17",
+        "end": "2025-01-17",
+        "tags": ["Blender"],
+        "src": "/src/assets/images/portfolio/distributor.png"
+      },
+      {
+        "id": 6,
+        "name": "Fox",
+        "details": "Pixel art d'une statue de renard, prototype pour un jeu en vue top-down.L'objectif était de créer un modèle de statue pouvant être intégré dans un projet de jeu vidéo, en testant différents styles d'ombrage.",
+        "begin": "2025-01-17",
+        "end": "2025-01-17",
+        "tags": ["Aseprite"],
+        "src": "/src/assets/images/portfolio/fox.png"
+      },
+      {
+        "id": 7,
+        "name": "Insomnia",
+        "details": "Illustration inspirée du clip 'Insomnia' d'Eve sur Krita.Travail sur l'ombrage et les couleurs pour capturer l'atmosphère onirique et mystérieuse de l'univers du clip.",
+        "begin": "2025-01-17",
+        "end": "2025-01-17",
+        "tags": ["Krita"],
+        "src": "/src/assets/images/portfolio/insomnia.png"
+      },
+      {
+        "id": 8,
+        "name": "Profile Picture",
+        "details": "Illustration personnelle pour une photo de profil sur Krita.Expérimentation autour du character design et du rendu digital painting.",
+        "begin": "2025-01-17",
+        "end": "2025-01-17",
+        "tags": ["Krita"],
+        "src": "/src/assets/images/portfolio/profile.png"
+      },
+      {
+        "id": 9,
+        "name": "OLIV",
+        "details": "Prototype de character design pour un projet de jeu en vue top-down.Exploration de différents styles graphiques pour un personnage original destiné à être animé.",
+        "begin": "2025-01-17",
+        "end": "2025-01-17",
+        "tags": ["Aseprite"],
+        "src": "/src/assets/images/portfolio/oliv.png"
+      },
+      {
+        "id": 10,
+        "name": "Project 3D",
+        "details": "Modélisation réalisée dans le cadre de mon projet professionnel de virtualisation en L3.Entraînement à la création de modèles complexes destinés à être intégrés dans un environnement interactif.",
+        "begin": "2025-10-02",
+        "end": "2025-02-05",
+        "tags": ["Blender"],
+        "src": "/src/assets/images/portfolio/project.png"
+      },
+      {
+        "id": 11,
+        "name": "Sword",
+        "details": "Modèle 3D d'une épée avec référence 2D.Exploration du workflow entre concept 2D et modélisation 3D pour assurer une cohérence stylistique.",
+        "begin": "2025-10-02",
+        "end": "2025-02-05",
+        "tags": ["Blender"],
+        "src": "/src/assets/images/portfolio/sword.png"
+      },
+      {
+        "id": 12,
+        "name": "SUBWAY EVENING",
+        "details": "Pixel art d'un métro avec un personnage sur Aseprite.Travail sur l'atmosphère nocturne et la composition pour une scène immersive.",
+        "begin": "2025-10-02",
+        "end": "2025-02-05",
+        "tags": ["Aseprite"],
+        "src": "/src/assets/images/portfolio/subway_pixel.png"
+      },
+      {
+        "id": 13,
+        "name": "Subway sunny day",
+        "details": "Scène 3D d'un métro en journée, expérimentation avec Grease Pencil.Projet visant à intégrer des éléments 2D dans un environnement 3D.",
+        "begin": "2025-10-02",
+        "end": "2025-02-05",
+        "tags": ["Blender"],
+        "src": "/src/assets/images/portfolio/subway_sunny-day.png"
+      }
+      ,
+      {
+        "id": 14,
+        "name": "Subway midnight",
+        "details": "Scène 3D d'un métro de nuit sur Blender.Focus sur l'éclairage dramatique et la mise en scène pour un rendu cinématographique.",
+        "begin": "2025-10-02",
+        "end": "2025-02-05",
+        "tags": ["Blender"],
+        "src": "/src/assets/images/portfolio/subway_midnight.png"
+      }
+      ,
+      {
+        "id": 15,
+        "name": "Tileset",
+        "details": "Création d'un tileset sur Aseprite.Entraînement à la conception modulaire d'assets pour un jeu vidéo.",
+        "begin": "2025-10-02",
+        "end": "2025-02-05",
+        "tags": ["Aseprite"],
+        "src": "/src/assets/images/portfolio/tilemap.png"
+      }
+      ,
+      {
+        "id": 16,
+        "name": "Room",
+        "details": "Pixel art d'une petite chambre sur Aseprite.Expérimentation sur la perspective et la décoration d'intérieur en pixel art.",
+        "begin": "2025-10-02",
+        "end": "2025-02-05",
+        "tags": ["Aseprite"],
+        "src": "/src/assets/images/portfolio/room.png"
+      }
+    ]
+}
+  

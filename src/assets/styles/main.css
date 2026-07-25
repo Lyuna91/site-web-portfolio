@@ -1,0 +1,31 @@
+:root {
+    --background-color: #FEC456;
+    --text-color: #2C1105;
+    --background-color-2: #ba2f2d;
+}
+
+html,body {
+    color: var(--text-color);
+    background-color: var(--background-color-2);
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: "Quicksand", serif;
+    font-weight: 600;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    height: auto;
+}
+
+html,body::selection{
+    background-color: var(--text-color);
+    color: var(--background-color);
+}
+
+.loading{
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    justify-content: center;
+    align-items: center;
+}
